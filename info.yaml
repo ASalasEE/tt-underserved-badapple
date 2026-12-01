@@ -17,7 +17,28 @@ project:
   # Source files must be in ./src and you must list each source file separately, one per line.
   # Don't forget to also update `PROJECT_SOURCES` in test/Makefile.
   source_files:
-    - "project.v"
+  - "rf_shift_reg.v"
+  - "serv_aligner.v"
+  - "serv_alu.v"
+  - "serv_bufreg.v"
+  - "serv_bufreg2.v"
+  - "serv_compdec.v"
+  - "serv_csr.v"
+  - "serv_ctrl.v"
+  - "serv_debug.v"
+  - "serv_decode.v"
+  - "serv_immdec.v"
+  - "serv_mem_if.v"
+  - "serv_rf_if.v"
+  - "serv_rf_ram.v"
+  - "serv_rf_ram_if.v"
+  - "serv_rf_top.v"
+  - "serv_state.v"
+  - "serv_synth_wrapper.v"
+  - "serv_top.v"
+  - "spimemio.v"
+  - "subservient_gpio.v"
+  - "underserved.v"
 
 # The pinout of your project. Leave unused pins blank. DO NOT delete or add any pins.
 # This section is for the datasheet/website. Use descriptive names (e.g., RX, TX, MOSI, SCL, SEG_A, etc.).
