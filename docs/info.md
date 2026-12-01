@@ -9,3 +9,8 @@ Connect an external SPI Flash loaded with the compiled RISC-V firmware and RLE v
 ## External hardware
 
 External 3.3V SPI NOR Flash (e.g., Winbond W25Q32JV) or RP2040 SPI Flash emulation on the Tiny Tapeout demo board.
+
+## Repository Structure
+* `src/`: Synthesizable Verilog RTL for RiscApple (SERV core + SPI XIP + GPIO).
+* `badapple_payload/`: Precompiled `firmware.bin`, RLE video bitstream, and terminal Braille player.
+* `hardware_bringup/`: PCB bring-up guide, 3.3V SPI Flash wiring, and RP2040 emulation setup.

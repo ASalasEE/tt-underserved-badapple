@@ -1,3 +1,4 @@
+// RiscApple SoC (SERV RISC-V RV32I) - Tiny Tapeout Production RTL
 /*
  * Copyright (c) 2024 Your Name
  * SPDX-License-Identifier: Apache-2.0
