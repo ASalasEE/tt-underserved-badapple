@@ -1,20 +1,11 @@
-<!---
-
-This file is used to generate your project datasheet. Please fill in the information below and delete any unused
-sections.
-
-You can also include images in this folder and reference them in the markdown. Each image must be less than
-512 kb in size, and the combined size of all images must be less than 1 MB.
--->
-
 ## How it works
 
-Explain how your project works
+RiskApple is a bit-serial RISC-V SoC based on the SERV core (Underserved variation), occupying 1x1 tile. It executes instructions directly from external SPI Flash (XIP) and decodes Run-Length Encoded (RLE) video frames, outputting serial pixel data via `uo_out[0]`.
 
 ## How to test
 
-Explain how to use your project
+Connect an external SPI Flash loaded with the compiled RISC-V firmware and RLE video payload to `uo_out[7:5]` and `ui_in[7]`. Apply a 50 MHz clock and release `rst_n` to stream video bits on `uo_out[0]` until `uo_out[2]` goes high.
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+External 3.3V SPI NOR Flash (e.g., Winbond W25Q32JV) or RP2040 SPI Flash emulation on the Tiny Tapeout demo board.
